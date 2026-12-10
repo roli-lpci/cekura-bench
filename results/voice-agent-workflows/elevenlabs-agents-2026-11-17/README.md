@@ -73,7 +73,7 @@ conversations for the two runs, with no other caller dropouts.
 
 All calls were rescored once with the four later-added metrics (Tool Call Success,
 Unnecessary Repetition, Appropriate Call Termination and the list-text Tool Call
-Accuracy), so each carries the same 12 metrics as Smallest AI's runs.
+Accuracy). Every call in the published snapshot carries 11 metric fields.
 
 ## Reproduce the counts
 
